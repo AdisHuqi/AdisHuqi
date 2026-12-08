@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-labelledby="title">
+<title id="title">Adis Huqi · Software developer</title>
+<style>
+.route { stroke-dasharray: 16 700; animation: drive 6s linear infinite; }
+@keyframes drive { from {stroke-dashoffset:16} to {stroke-dashoffset:-700} }
+@media (prefers-reduced-motion: reduce) { .route {animation:none;stroke-dashoffset:-180} }
+</style>
+<rect width="1000" height="220" rx="16" fill="#102f30"/>
+<g font-family="Verdana,sans-serif">
+<text x="45" y="112" font-weight="700" font-size="67" fill="#fff8e6">Adis Huqi</text>
+<text x="48" y="158" font-size="24" fill="#bed6c9">Software developer</text>
+</g>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path id="track" d="M530 156 H595 Q608 156 621 143 L688 76 Q699 65 715 65 H793 Q809 65 820 76 L859 115 Q870 126 886 126 H953" stroke="#517674" stroke-width="5"/>
+<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#track" class="route" stroke="#e2fe86" stroke-width="7"/>
+</g>
+<g fill="#102f30" stroke="#e2fe86" stroke-width="4"><circle cx="530" cy="156" r="8"/><circle cx="953" cy="126" r="8"/></g>
+</svg>
